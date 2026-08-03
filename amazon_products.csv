@@ -1,0 +1,1001 @@
+product_id,product_name,category,brand,price,discount_percent,rating,num_reviews,stock_quantity,selling_price
+P1000,Product 1,Toys,ActiveGear,4898.53,50,4.8,3268,339,2449.26
+P1001,Product 2,Books,Prime Choice,14664.23,20,3.1,584,191,11731.38
+P1002,Product 3,Beauty,SmartBuy,3092.0,15,1.9,2799,324,2628.2
+P1003,Product 4,Toys,Prime Choice,10428.28,50,2.8,359,466,5214.14
+P1004,Product 5,Clothing,ZenLife,12339.29,0,4.7,2866,213,12339.29
+P1005,Product 6,Grocery,StyleHub,712.68,20,1.7,2011,314,570.14
+P1006,Product 7,Beauty,TechTrend,10088.41,20,1.9,4939,443,8070.73
+P1007,Product 8,Beauty,ActiveGear,14278.05,30,1.1,4006,466,9994.63
+P1008,Product 9,Toys,UrbanNest,1950.0,0,1.1,1625,381,1950.0
+P1009,Product 10,Home & Kitchen,TechTrend,13453.59,30,4.3,2764,366,9417.51
+P1010,Product 11,Clothing,ZenLife,8961.77,0,3.9,890,317,8961.77
+P1011,Product 12,Toys,SmartBuy,9287.02,30,2.4,731,143,6500.91
+P1012,Product 13,Clothing,UrbanNest,9232.48,50,3.8,3961,383,4616.24
+P1013,Product 14,Clothing,TrueValue,4551.95,10,2.6,4701,215,4096.76
+P1014,Product 15,Grocery,DailyBasket,14034.44,15,4.8,2504,360,11929.27
+P1015,Product 16,Beauty,UrbanNest,14215.47,15,4.9,614,323,12083.15
+P1016,Product 17,Books,ZenLife,9416.66,0,2.6,3806,14,9416.66
+P1017,Product 18,Grocery,PlayMore,11772.78,5,4.4,1719,216,11184.14
+P1018,Product 19,Grocery,DailyBasket,9222.26,40,4.1,4769,491,5533.36
+P1019,Product 20,Clothing,Prime Choice,7317.02,20,2.2,1587,438,5853.62
+P1020,Product 21,Sports,ActiveGear,9945.88,20,1.9,1611,34,7956.7
+P1021,Product 22,Beauty,Prime Choice,8339.27,0,2.8,896,182,8339.27
+P1022,Product 23,Home & Kitchen,UrbanNest,9001.99,50,4.1,277,269,4501.0
+P1023,Product 24,Grocery,Prime Choice,11778.89,30,4.8,4647,432,8245.22
+P1024,Product 25,Books,ZenLife,7264.95,5,4.1,1636,466,6901.7
+P1025,Product 26,Sports,TrueValue,706.28,10,4.4,2158,357,635.65
+P1026,Product 27,Sports,SmartBuy,2542.76,30,3.4,2432,99,1779.93
+P1027,Product 28,Home & Kitchen,ActiveGear,6634.69,30,4.3,3904,6,4644.28
+P1028,Product 29,Grocery,Prime Choice,10899.64,0,4.1,4856,29,10899.64
+P1029,Product 30,Books,Prime Choice,8939.45,0,2.5,3262,466,8939.45
+P1030,Product 31,Beauty,UrbanNest,9789.03,50,3.2,1449,304,4894.52
+P1031,Product 32,Electronics,SmartBuy,7240.74,20,4.2,4500,472,5792.59
+P1032,Product 33,Books,TechTrend,9274.17,0,1.2,1232,143,9274.17
+P1033,Product 34,Home & Kitchen,Prime Choice,5001.69,0,4.2,4117,110,5001.69
+P1034,Product 35,Sports,ZenLife,7105.19,0,1.7,677,231,7105.19
+P1035,Product 36,Beauty,PlayMore,11189.5,50,3.1,2658,178,5594.75
+P1036,Product 37,Books,ActiveGear,13090.18,20,4.2,2028,71,10472.14
+P1037,Product 38,Electronics,Prime Choice,6560.9,10,2.0,3758,209,5904.81
+P1038,Product 39,Electronics,ZenLife,749.6,10,2.0,4624,219,674.64
+P1039,Product 40,Clothing,ZenLife,2508.08,40,2.6,2037,79,1504.85
+P1040,Product 41,Clothing,ActiveGear,409.85,40,4.6,2649,499,245.91
+P1041,Product 42,Toys,TechTrend,9833.27,0,1.0,656,82,9833.27
+P1042,Product 43,Home & Kitchen,ZenLife,5050.82,40,4.6,165,41,3030.49
+P1043,Product 44,Grocery,PlayMore,8182.47,20,1.6,4944,272,6545.98
+P1044,Product 45,Books,ZenLife,7449.32,50,5.0,4591,190,3724.66
+P1045,Product 46,Books,ZenLife,1313.83,10,4.8,589,172,1182.45
+P1046,Product 47,Grocery,ZenLife,6108.0,30,3.0,4524,460,4275.6
+P1047,Product 48,Toys,TrueValue,3385.58,10,3.1,2821,6,3047.02
+P1048,Product 49,Sports,TrueValue,6333.58,10,2.9,4258,154,5700.22
+P1049,Product 50,Sports,TechTrend,3132.52,20,3.5,1262,9,2506.02
+P1050,Product 51,Toys,Prime Choice,12622.58,40,1.4,71,33,7573.55
+P1051,Product 52,Sports,ZenLife,2694.65,30,1.1,3516,35,1886.26
+P1052,Product 53,Clothing,SmartBuy,14415.59,20,1.2,4750,408,11532.47
+P1053,Product 54,Books,Prime Choice,6296.44,0,2.8,3580,5,6296.44
+P1054,Product 55,Toys,TechTrend,12708.9,50,2.1,268,407,6354.45
+P1055,Product 56,Books,StyleHub,9468.22,15,3.5,1776,401,8047.99
+P1056,Product 57,Grocery,Prime Choice,11056.45,10,5.0,2462,214,9950.8
+P1057,Product 58,Electronics,Prime Choice,11538.85,15,2.5,1268,133,9808.02
+P1058,Product 59,Clothing,DailyBasket,7621.69,50,3.3,1015,284,3810.84
+P1059,Product 60,Beauty,UrbanNest,8194.72,50,2.7,2722,125,4097.36
+P1060,Product 61,Clothing,DailyBasket,7758.05,20,4.4,1083,408,6206.44
+P1061,Product 62,Toys,PlayMore,8861.66,20,4.6,4101,438,7089.33
+P1062,Product 63,Beauty,TrueValue,537.01,20,4.5,406,336,429.61
+P1063,Product 64,Electronics,TrueValue,5992.57,15,4.9,3076,173,5093.68
+P1064,Product 65,Toys,UrbanNest,9131.82,20,1.1,985,151,7305.46
+P1065,Product 66,Home & Kitchen,ActiveGear,9005.68,50,4.4,3603,330,4502.84
+P1066,Product 67,Books,ActiveGear,11914.84,0,4.0,4485,25,11914.84
+P1067,Product 68,Electronics,TechTrend,9859.29,20,1.9,709,382,7887.43
+P1068,Product 69,Books,UrbanNest,14882.78,5,4.8,2618,114,14138.64
+P1069,Product 70,Sports,Prime Choice,4328.72,40,1.6,4849,381,2597.23
+P1070,Product 71,Home & Kitchen,ActiveGear,5450.71,15,3.7,1411,481,4633.1
+P1071,Product 72,Home & Kitchen,ZenLife,5818.71,5,1.9,4621,283,5527.77
+P1072,Product 73,Electronics,SmartBuy,7040.08,20,2.7,1485,386,5632.06
+P1073,Product 74,Home & Kitchen,Prime Choice,12556.21,50,3.9,2950,74,6278.1
+P1074,Product 75,Beauty,PlayMore,3612.54,0,3.3,4651,165,3612.54
+P1075,Product 76,Home & Kitchen,ZenLife,11662.18,10,2.7,2934,188,10495.96
+P1076,Product 77,Books,ZenLife,6138.53,30,2.3,4114,77,4296.97
+P1077,Product 78,Books,UrbanNest,9067.25,40,4.4,4670,434,5440.35
+P1078,Product 79,Toys,TechTrend,9524.49,30,1.6,1003,89,6667.14
+P1079,Product 80,Books,PlayMore,5654.82,20,2.7,2466,175,4523.86
+P1080,Product 81,Toys,ActiveGear,7737.48,40,4.6,2466,20,4642.49
+P1081,Product 82,Books,UrbanNest,6253.58,40,4.4,1938,53,3752.15
+P1082,Product 83,Beauty,ActiveGear,1129.15,0,2.6,1939,183,1129.15
+P1083,Product 84,Grocery,UrbanNest,6613.2,40,4.1,1635,358,3967.92
+P1084,Product 85,Toys,UrbanNest,1550.26,15,4.3,1698,221,1317.72
+P1085,Product 86,Clothing,UrbanNest,6134.21,5,4.6,4527,314,5827.5
+P1086,Product 87,Sports,TechTrend,8934.08,5,3.2,2091,327,8487.38
+P1087,Product 88,Electronics,UrbanNest,8732.86,5,1.8,1895,178,8296.22
+P1088,Product 89,Books,StyleHub,9972.72,15,2.0,4240,275,8476.81
+P1089,Product 90,Home & Kitchen,SmartBuy,1518.49,30,2.2,3398,111,1062.94
+P1090,Product 91,Grocery,ActiveGear,9816.29,0,3.4,1073,223,9816.29
+P1091,Product 92,Books,Prime Choice,4750.32,40,1.1,2402,213,2850.19
+P1092,Product 93,Home & Kitchen,DailyBasket,6045.18,15,3.5,4895,58,5138.4
+P1093,Product 94,Sports,PlayMore,12883.85,5,2.5,3212,326,12239.66
+P1094,Product 95,Sports,TrueValue,233.56,20,2.2,4037,392,186.85
+P1095,Product 96,Sports,TechTrend,8866.94,10,4.5,1151,108,7980.25
+P1096,Product 97,Home & Kitchen,Prime Choice,9020.44,40,2.8,2445,384,5412.26
+P1097,Product 98,Books,ZenLife,6009.63,15,1.4,1956,156,5108.19
+P1098,Product 99,Sports,StyleHub,3630.95,50,4.3,4558,190,1815.48
+P1099,Product 100,Beauty,TrueValue,3595.88,15,1.2,3907,199,3056.5
+P1100,Product 101,Toys,DailyBasket,13267.16,0,3.9,807,311,13267.16
+P1101,Product 102,Home & Kitchen,Prime Choice,6685.61,0,4.1,186,195,6685.61
+P1102,Product 103,Home & Kitchen,TrueValue,5029.58,15,2.4,4827,34,4275.14
+P1103,Product 104,Books,Prime Choice,6786.23,5,4.3,4524,378,6446.92
+P1104,Product 105,Home & Kitchen,StyleHub,10073.59,10,3.1,1307,386,9066.23
+P1105,Product 106,Home & Kitchen,DailyBasket,2270.92,40,2.9,2284,245,1362.55
+P1106,Product 107,Sports,ZenLife,6796.01,0,1.2,4866,236,6796.01
+P1107,Product 108,Books,UrbanNest,8859.07,40,2.2,757,103,5315.44
+P1108,Product 109,Sports,ActiveGear,14233.84,5,4.7,4231,6,13522.15
+P1109,Product 110,Toys,ZenLife,3861.92,40,2.6,4887,282,2317.15
+P1110,Product 111,Grocery,UrbanNest,5452.2,20,3.2,3854,0,4361.76
+P1111,Product 112,Toys,TechTrend,5751.82,0,3.1,4266,218,5751.82
+P1112,Product 113,Grocery,SmartBuy,9122.12,5,3.4,2206,463,8666.01
+P1113,Product 114,Sports,PlayMore,5414.66,5,1.2,3558,229,5143.93
+P1114,Product 115,Toys,PlayMore,8048.86,10,2.4,1580,454,7243.97
+P1115,Product 116,Books,ActiveGear,11748.46,10,3.9,961,171,10573.61
+P1116,Product 117,Electronics,DailyBasket,10609.95,20,1.8,3847,86,8487.96
+P1117,Product 118,Sports,StyleHub,6750.34,5,1.8,3575,40,6412.82
+P1118,Product 119,Grocery,DailyBasket,12976.69,30,1.0,875,122,9083.68
+P1119,Product 120,Beauty,StyleHub,8415.85,5,2.7,2418,330,7995.06
+P1120,Product 121,Grocery,DailyBasket,8144.14,10,4.5,4198,297,7329.73
+P1121,Product 122,Beauty,SmartBuy,608.43,30,1.2,1001,372,425.9
+P1122,Product 123,Home & Kitchen,TechTrend,14801.71,0,1.8,3384,416,14801.71
+P1123,Product 124,Toys,TechTrend,1931.39,0,2.2,4066,177,1931.39
+P1124,Product 125,Beauty,UrbanNest,3543.08,40,3.9,2845,62,2125.85
+P1125,Product 126,Grocery,TrueValue,869.33,15,3.6,1481,483,738.93
+P1126,Product 127,Home & Kitchen,TechTrend,9635.68,10,2.7,3301,164,8672.11
+P1127,Product 128,Electronics,TechTrend,3447.27,15,4.0,657,488,2930.18
+P1128,Product 129,Books,ZenLife,2781.34,30,3.4,2780,186,1946.94
+P1129,Product 130,Books,ZenLife,1418.57,10,4.6,422,382,1276.71
+P1130,Product 131,Books,UrbanNest,1638.41,20,4.3,3681,208,1310.73
+P1131,Product 132,Beauty,TrueValue,8811.18,5,2.0,4266,226,8370.62
+P1132,Product 133,Electronics,ActiveGear,10353.99,20,2.1,2710,431,8283.19
+P1133,Product 134,Beauty,ZenLife,6020.34,30,1.5,452,388,4214.24
+P1134,Product 135,Toys,ActiveGear,7249.95,10,2.3,2397,47,6524.96
+P1135,Product 136,Beauty,Prime Choice,10320.61,50,5.0,1975,223,5160.3
+P1136,Product 137,Electronics,ZenLife,357.98,30,2.6,1657,2,250.59
+P1137,Product 138,Electronics,SmartBuy,4913.97,50,1.9,2541,371,2456.98
+P1138,Product 139,Toys,TrueValue,14599.13,5,4.0,3075,174,13869.17
+P1139,Product 140,Electronics,UrbanNest,8743.25,0,3.2,3164,445,8743.25
+P1140,Product 141,Grocery,Prime Choice,3887.2,0,1.6,2966,98,3887.2
+P1141,Product 142,Electronics,TrueValue,7873.3,30,2.5,2053,115,5511.31
+P1142,Product 143,Books,SmartBuy,5204.88,15,2.7,287,269,4424.15
+P1143,Product 144,Grocery,TrueValue,8029.98,10,4.0,3217,446,7226.98
+P1144,Product 145,Grocery,SmartBuy,1972.67,10,1.1,3854,367,1775.4
+P1145,Product 146,Toys,SmartBuy,2076.58,0,2.1,1447,252,2076.58
+P1146,Product 147,Clothing,ActiveGear,2237.92,40,3.1,607,316,1342.75
+P1147,Product 148,Clothing,DailyBasket,14103.25,20,2.1,4552,414,11282.6
+P1148,Product 149,Electronics,Prime Choice,11019.93,40,3.5,1764,94,6611.96
+P1149,Product 150,Grocery,TrueValue,2518.65,5,2.9,1225,272,2392.72
+P1150,Product 151,Clothing,StyleHub,2905.59,20,2.4,1235,379,2324.47
+P1151,Product 152,Clothing,Prime Choice,10989.09,20,4.8,1029,23,8791.27
+P1152,Product 153,Electronics,DailyBasket,2426.0,30,3.5,2671,115,1698.2
+P1153,Product 154,Clothing,Prime Choice,3594.2,0,1.5,3962,150,3594.2
+P1154,Product 155,Beauty,TechTrend,14453.83,40,3.2,4542,337,8672.3
+P1155,Product 156,Home & Kitchen,StyleHub,3903.32,40,4.1,4930,49,2341.99
+P1156,Product 157,Toys,DailyBasket,9957.98,0,3.8,3177,205,9957.98
+P1157,Product 158,Home & Kitchen,ActiveGear,14681.58,40,1.7,3722,497,8808.95
+P1158,Product 159,Electronics,TrueValue,5676.4,50,4.9,4906,334,2838.2
+P1159,Product 160,Books,PlayMore,360.01,0,2.8,1475,78,360.01
+P1160,Product 161,Toys,DailyBasket,3737.04,30,1.6,2896,69,2615.93
+P1161,Product 162,Electronics,UrbanNest,12479.9,15,1.7,808,26,10607.92
+P1162,Product 163,Grocery,TrueValue,12982.54,20,1.4,978,270,10386.03
+P1163,Product 164,Books,DailyBasket,11550.71,30,4.2,2463,49,8085.5
+P1164,Product 165,Home & Kitchen,TechTrend,1784.45,10,1.5,725,291,1606.0
+P1165,Product 166,Electronics,PlayMore,11952.9,5,1.5,2501,246,11355.26
+P1166,Product 167,Grocery,TechTrend,13788.22,15,4.4,3362,263,11719.99
+P1167,Product 168,Toys,PlayMore,9048.68,10,2.4,1216,78,8143.81
+P1168,Product 169,Toys,UrbanNest,14118.98,20,1.1,4051,386,11295.18
+P1169,Product 170,Sports,TrueValue,12419.73,40,1.2,2197,189,7451.84
+P1170,Product 171,Grocery,ActiveGear,10037.54,0,1.6,2806,46,10037.54
+P1171,Product 172,Beauty,TechTrend,8699.64,20,1.9,778,460,6959.71
+P1172,Product 173,Clothing,TechTrend,5293.1,30,3.7,972,360,3705.17
+P1173,Product 174,Books,SmartBuy,2472.54,5,1.6,2810,353,2348.91
+P1174,Product 175,Grocery,PlayMore,9113.42,30,1.5,2123,471,6379.39
+P1175,Product 176,Sports,ZenLife,4839.18,15,4.1,598,487,4113.3
+P1176,Product 177,Clothing,TrueValue,13009.8,15,3.7,3341,351,11058.33
+P1177,Product 178,Clothing,PlayMore,14900.71,5,2.7,224,188,14155.67
+P1178,Product 179,Electronics,SmartBuy,11310.93,50,3.2,840,415,5655.46
+P1179,Product 180,Clothing,Prime Choice,1447.27,10,2.2,1814,255,1302.54
+P1180,Product 181,Beauty,PlayMore,4400.7,10,2.9,4809,221,3960.63
+P1181,Product 182,Toys,ActiveGear,1724.84,15,3.0,1106,371,1466.11
+P1182,Product 183,Sports,TrueValue,9792.27,15,2.5,124,240,8323.43
+P1183,Product 184,Clothing,SmartBuy,11501.11,40,4.6,3246,268,6900.67
+P1184,Product 185,Electronics,Prime Choice,13892.48,0,1.1,2931,0,13892.48
+P1185,Product 186,Beauty,StyleHub,6628.21,40,4.1,4125,33,3976.93
+P1186,Product 187,Home & Kitchen,SmartBuy,13530.4,40,1.5,2971,445,8118.24
+P1187,Product 188,Toys,StyleHub,13180.46,50,4.2,2017,78,6590.23
+P1188,Product 189,Toys,TrueValue,4825.53,10,3.5,2415,235,4342.98
+P1189,Product 190,Sports,TechTrend,13046.49,50,4.4,4590,333,6523.24
+P1190,Product 191,Toys,SmartBuy,5696.89,50,1.4,3096,376,2848.44
+P1191,Product 192,Clothing,UrbanNest,4522.65,5,3.2,1609,348,4296.52
+P1192,Product 193,Electronics,StyleHub,9770.86,10,3.0,717,97,8793.77
+P1193,Product 194,Toys,ActiveGear,4992.21,0,3.8,3561,81,4992.21
+P1194,Product 195,Toys,UrbanNest,9489.74,30,3.1,1016,454,6642.82
+P1195,Product 196,Home & Kitchen,DailyBasket,9186.1,15,3.2,3565,476,7808.18
+P1196,Product 197,Home & Kitchen,DailyBasket,8494.8,15,2.7,4701,414,7220.58
+P1197,Product 198,Books,Prime Choice,5767.63,0,2.2,4470,191,5767.63
+P1198,Product 199,Beauty,TechTrend,8272.19,50,2.9,1960,252,4136.1
+P1199,Product 200,Clothing,TrueValue,8987.23,40,1.5,1048,408,5392.34
+P1200,Product 201,Toys,SmartBuy,8230.28,5,4.8,1357,37,7818.77
+P1201,Product 202,Grocery,ZenLife,6721.29,50,3.9,3426,13,3360.64
+P1202,Product 203,Toys,ActiveGear,317.55,15,4.8,115,391,269.92
+P1203,Product 204,Electronics,StyleHub,8846.81,20,1.9,2095,346,7077.45
+P1204,Product 205,Books,TrueValue,2608.99,40,4.5,1801,309,1565.39
+P1205,Product 206,Beauty,UrbanNest,9674.02,15,4.2,2146,385,8222.92
+P1206,Product 207,Grocery,DailyBasket,11413.99,20,3.7,1620,208,9131.19
+P1207,Product 208,Books,ActiveGear,7556.14,50,3.5,4780,356,3778.07
+P1208,Product 209,Sports,ZenLife,8180.76,0,2.3,2950,461,8180.76
+P1209,Product 210,Beauty,SmartBuy,14276.98,0,4.3,3792,88,14276.98
+P1210,Product 211,Toys,Prime Choice,12722.64,40,3.0,2941,55,7633.58
+P1211,Product 212,Toys,ZenLife,13722.04,15,1.3,4905,93,11663.73
+P1212,Product 213,Beauty,ActiveGear,12224.93,10,2.3,977,92,11002.44
+P1213,Product 214,Toys,ZenLife,1721.99,20,4.7,3066,339,1377.59
+P1214,Product 215,Clothing,ActiveGear,2319.13,5,4.4,783,84,2203.17
+P1215,Product 216,Beauty,ActiveGear,7946.22,15,4.9,240,444,6754.29
+P1216,Product 217,Books,PlayMore,3765.68,5,3.5,1553,244,3577.4
+P1217,Product 218,Beauty,StyleHub,7202.24,15,2.0,4578,21,6121.9
+P1218,Product 219,Grocery,DailyBasket,5975.44,10,1.7,1012,290,5377.9
+P1219,Product 220,Toys,PlayMore,8285.82,10,1.7,186,484,7457.24
+P1220,Product 221,Clothing,SmartBuy,11228.2,40,1.1,1881,271,6736.92
+P1221,Product 222,Clothing,PlayMore,10760.53,40,2.6,4586,305,6456.32
+P1222,Product 223,Sports,TechTrend,7865.91,10,1.8,430,121,7079.32
+P1223,Product 224,Books,TechTrend,12353.48,30,2.6,238,127,8647.44
+P1224,Product 225,Home & Kitchen,DailyBasket,6519.28,10,4.7,2345,112,5867.35
+P1225,Product 226,Home & Kitchen,ZenLife,13460.94,0,2.7,75,426,13460.94
+P1226,Product 227,Beauty,StyleHub,1161.15,0,4.5,1356,272,1161.15
+P1227,Product 228,Sports,DailyBasket,14324.39,30,3.4,4922,335,10027.07
+P1228,Product 229,Electronics,ActiveGear,9854.58,50,2.0,2330,441,4927.29
+P1229,Product 230,Beauty,UrbanNest,5762.49,20,2.4,4686,129,4609.99
+P1230,Product 231,Sports,StyleHub,3036.79,50,1.3,1902,131,1518.4
+P1231,Product 232,Books,StyleHub,7239.31,5,2.3,4013,84,6877.34
+P1232,Product 233,Books,ActiveGear,2998.11,50,3.7,4670,422,1499.06
+P1233,Product 234,Books,ActiveGear,2577.51,15,1.3,4987,481,2190.88
+P1234,Product 235,Books,Prime Choice,9298.16,50,1.8,2059,349,4649.08
+P1235,Product 236,Books,DailyBasket,7893.49,15,2.5,140,389,6709.47
+P1236,Product 237,Sports,ActiveGear,10084.1,30,4.9,1789,80,7058.87
+P1237,Product 238,Sports,TechTrend,13951.06,0,4.1,3626,486,13951.06
+P1238,Product 239,Clothing,SmartBuy,8030.21,40,3.9,16,472,4818.13
+P1239,Product 240,Grocery,UrbanNest,8755.47,15,1.5,4348,324,7442.15
+P1240,Product 241,Home & Kitchen,DailyBasket,1434.52,0,4.1,464,68,1434.52
+P1241,Product 242,Toys,TrueValue,10792.49,20,4.1,4471,147,8633.99
+P1242,Product 243,Books,TechTrend,6057.99,5,3.4,1827,447,5755.09
+P1243,Product 244,Electronics,ZenLife,14653.18,20,5.0,3028,15,11722.54
+P1244,Product 245,Toys,ActiveGear,12365.12,30,2.3,519,306,8655.58
+P1245,Product 246,Sports,TrueValue,7884.49,50,4.8,89,104,3942.24
+P1246,Product 247,Electronics,ActiveGear,1935.14,50,4.7,4815,164,967.57
+P1247,Product 248,Electronics,StyleHub,12905.15,10,1.0,2851,487,11614.64
+P1248,Product 249,Electronics,TechTrend,12016.54,10,2.8,2843,200,10814.89
+P1249,Product 250,Clothing,StyleHub,2849.5,10,4.9,4725,196,2564.55
+P1250,Product 251,Sports,Prime Choice,4498.94,20,1.4,1884,425,3599.15
+P1251,Product 252,Electronics,StyleHub,11921.56,15,3.2,4171,184,10133.33
+P1252,Product 253,Books,Prime Choice,2859.09,5,4.9,925,321,2716.14
+P1253,Product 254,Beauty,Prime Choice,13774.43,10,3.2,3734,264,12396.99
+P1254,Product 255,Electronics,TrueValue,6424.88,30,1.8,969,362,4497.42
+P1255,Product 256,Clothing,ActiveGear,1395.97,30,3.3,1094,99,977.18
+P1256,Product 257,Toys,ZenLife,12254.47,10,1.8,3195,341,11029.02
+P1257,Product 258,Sports,StyleHub,5664.67,50,3.1,1404,319,2832.34
+P1258,Product 259,Grocery,TechTrend,7944.36,10,1.3,3364,213,7149.92
+P1259,Product 260,Clothing,Prime Choice,1772.45,5,3.4,4290,277,1683.83
+P1260,Product 261,Electronics,ActiveGear,137.5,10,3.1,3982,161,123.75
+P1261,Product 262,Sports,UrbanNest,9605.62,5,4.0,4323,438,9125.34
+P1262,Product 263,Beauty,DailyBasket,7775.63,30,3.5,4013,156,5442.94
+P1263,Product 264,Electronics,TrueValue,8943.32,10,3.2,4556,421,8048.99
+P1264,Product 265,Clothing,ZenLife,11926.58,20,3.8,4713,250,9541.26
+P1265,Product 266,Home & Kitchen,PlayMore,9734.07,40,1.6,3092,365,5840.44
+P1266,Product 267,Books,TrueValue,2703.3,20,3.4,4159,96,2162.64
+P1267,Product 268,Grocery,UrbanNest,5474.87,30,1.7,2074,17,3832.41
+P1268,Product 269,Toys,DailyBasket,13597.68,5,4.7,284,326,12917.8
+P1269,Product 270,Clothing,UrbanNest,11571.95,20,1.3,4933,448,9257.56
+P1270,Product 271,Sports,StyleHub,8393.45,5,2.7,4926,382,7973.78
+P1271,Product 272,Grocery,Prime Choice,3908.37,20,3.8,1187,96,3126.7
+P1272,Product 273,Grocery,ZenLife,4600.0,20,2.8,3969,0,3680.0
+P1273,Product 274,Grocery,SmartBuy,11005.91,5,1.4,2965,215,10455.61
+P1274,Product 275,Electronics,Prime Choice,12782.35,15,3.2,4319,131,10865.0
+P1275,Product 276,Books,SmartBuy,10103.9,20,3.6,783,259,8083.12
+P1276,Product 277,Electronics,DailyBasket,12161.81,10,3.8,949,124,10945.63
+P1277,Product 278,Sports,ActiveGear,11522.94,40,2.5,3939,81,6913.76
+P1278,Product 279,Electronics,PlayMore,2329.74,30,3.3,44,282,1630.82
+P1279,Product 280,Home & Kitchen,TechTrend,6416.2,15,2.8,1810,170,5453.77
+P1280,Product 281,Books,Prime Choice,2378.61,5,3.7,4566,58,2259.68
+P1281,Product 282,Books,ZenLife,3604.25,15,3.3,2081,31,3063.61
+P1282,Product 283,Sports,UrbanNest,13051.84,0,3.1,3498,160,13051.84
+P1283,Product 284,Toys,ZenLife,7145.56,0,2.0,829,283,7145.56
+P1284,Product 285,Home & Kitchen,DailyBasket,8076.37,20,1.0,1909,105,6461.1
+P1285,Product 286,Clothing,SmartBuy,2758.02,20,1.7,2581,104,2206.42
+P1286,Product 287,Electronics,UrbanNest,4752.16,10,1.5,691,438,4276.94
+P1287,Product 288,Beauty,TechTrend,3529.9,40,2.8,4019,227,2117.94
+P1288,Product 289,Electronics,TechTrend,3171.38,30,3.4,931,187,2219.97
+P1289,Product 290,Grocery,Prime Choice,9605.25,15,1.9,4936,69,8164.46
+P1290,Product 291,Electronics,DailyBasket,3926.83,0,4.8,3406,317,3926.83
+P1291,Product 292,Clothing,ActiveGear,9516.66,20,1.0,147,463,7613.33
+P1292,Product 293,Electronics,DailyBasket,970.03,50,4.1,1032,289,485.02
+P1293,Product 294,Home & Kitchen,SmartBuy,2211.58,50,3.5,1311,86,1105.79
+P1294,Product 295,Home & Kitchen,ZenLife,4189.92,30,2.5,387,369,2932.94
+P1295,Product 296,Books,TechTrend,8995.6,15,1.2,3121,361,7646.26
+P1296,Product 297,Sports,ZenLife,10169.71,20,3.5,1873,471,8135.77
+P1297,Product 298,Toys,ZenLife,6695.93,20,2.5,3588,55,5356.74
+P1298,Product 299,Beauty,ZenLife,6741.73,0,4.7,915,112,6741.73
+P1299,Product 300,Grocery,TechTrend,10895.03,0,3.2,1878,12,10895.03
+P1300,Product 301,Electronics,TrueValue,334.75,20,4.8,3748,439,267.8
+P1301,Product 302,Electronics,StyleHub,5181.58,5,1.9,277,17,4922.5
+P1302,Product 303,Clothing,SmartBuy,12298.55,20,3.9,1977,181,9838.84
+P1303,Product 304,Sports,TrueValue,9087.57,30,3.5,1859,460,6361.3
+P1304,Product 305,Home & Kitchen,SmartBuy,5124.02,20,4.0,3036,112,4099.22
+P1305,Product 306,Beauty,UrbanNest,13592.22,10,1.9,3371,228,12233.0
+P1306,Product 307,Books,DailyBasket,11611.85,40,3.7,4713,170,6967.11
+P1307,Product 308,Home & Kitchen,DailyBasket,4046.21,10,3.0,2182,294,3641.59
+P1308,Product 309,Grocery,PlayMore,9714.46,10,4.0,4675,188,8743.01
+P1309,Product 310,Sports,DailyBasket,8976.28,5,2.3,1170,425,8527.47
+P1310,Product 311,Grocery,TechTrend,6077.1,5,4.6,489,464,5773.24
+P1311,Product 312,Toys,ActiveGear,5567.01,50,1.3,2525,78,2783.5
+P1312,Product 313,Books,Prime Choice,5218.39,20,4.2,1182,145,4174.71
+P1313,Product 314,Toys,PlayMore,9295.24,10,4.4,4479,406,8365.72
+P1314,Product 315,Clothing,Prime Choice,6691.35,5,4.3,4258,181,6356.78
+P1315,Product 316,Grocery,SmartBuy,12494.59,0,3.1,2488,498,12494.59
+P1316,Product 317,Clothing,Prime Choice,10076.75,20,2.8,1876,285,8061.4
+P1317,Product 318,Electronics,Prime Choice,1141.05,30,5.0,2462,249,798.73
+P1318,Product 319,Toys,PlayMore,9638.15,40,1.9,1630,353,5782.89
+P1319,Product 320,Sports,UrbanNest,4139.37,15,3.2,287,313,3518.46
+P1320,Product 321,Grocery,ZenLife,8932.49,20,3.7,4282,195,7145.99
+P1321,Product 322,Beauty,DailyBasket,10233.65,15,3.8,1907,322,8698.6
+P1322,Product 323,Books,DailyBasket,3538.59,10,1.8,1161,70,3184.73
+P1323,Product 324,Home & Kitchen,TechTrend,6906.65,40,3.6,129,247,4143.99
+P1324,Product 325,Sports,PlayMore,2935.03,15,4.3,2363,145,2494.78
+P1325,Product 326,Sports,TechTrend,878.9,10,1.2,143,105,791.01
+P1326,Product 327,Clothing,ActiveGear,5738.68,0,4.6,15,262,5738.68
+P1327,Product 328,Toys,ActiveGear,5507.23,15,1.1,244,295,4681.15
+P1328,Product 329,Grocery,TechTrend,14932.65,40,2.4,926,69,8959.59
+P1329,Product 330,Grocery,PlayMore,6750.1,50,1.1,3178,469,3375.05
+P1330,Product 331,Electronics,TechTrend,5069.52,20,1.3,2176,192,4055.62
+P1331,Product 332,Electronics,DailyBasket,8748.66,10,4.6,886,67,7873.79
+P1332,Product 333,Books,TrueValue,1421.72,20,2.4,340,493,1137.38
+P1333,Product 334,Clothing,StyleHub,14428.78,40,2.7,2051,304,8657.27
+P1334,Product 335,Sports,Prime Choice,9560.54,5,1.9,3398,51,9082.51
+P1335,Product 336,Grocery,StyleHub,11346.84,10,3.4,3950,369,10212.16
+P1336,Product 337,Beauty,PlayMore,2639.29,15,3.4,305,362,2243.4
+P1337,Product 338,Clothing,StyleHub,6200.63,10,2.5,907,284,5580.57
+P1338,Product 339,Books,ActiveGear,6397.49,20,2.3,2654,404,5117.99
+P1339,Product 340,Books,SmartBuy,12344.74,0,4.5,3792,473,12344.74
+P1340,Product 341,Clothing,Prime Choice,117.43,10,2.5,4042,333,105.69
+P1341,Product 342,Books,ZenLife,4582.01,15,3.0,1371,8,3894.71
+P1342,Product 343,Clothing,PlayMore,14720.4,5,2.1,320,250,13984.38
+P1343,Product 344,Home & Kitchen,Prime Choice,7175.28,50,4.1,4654,430,3587.64
+P1344,Product 345,Clothing,StyleHub,5799.02,30,2.6,4059,331,4059.31
+P1345,Product 346,Toys,ActiveGear,1884.57,0,3.1,1131,297,1884.57
+P1346,Product 347,Clothing,UrbanNest,14615.03,50,2.0,2578,434,7307.52
+P1347,Product 348,Books,TrueValue,397.41,5,5.0,4042,183,377.54
+P1348,Product 349,Grocery,ZenLife,11083.72,10,2.2,3367,178,9975.35
+P1349,Product 350,Toys,TrueValue,11551.91,20,4.1,817,197,9241.53
+P1350,Product 351,Books,Prime Choice,3729.73,40,2.7,11,127,2237.84
+P1351,Product 352,Electronics,ActiveGear,10105.89,20,1.8,194,19,8084.71
+P1352,Product 353,Electronics,ActiveGear,1483.74,50,4.2,2537,471,741.87
+P1353,Product 354,Grocery,StyleHub,3929.26,15,2.3,2842,410,3339.87
+P1354,Product 355,Grocery,DailyBasket,11839.53,20,4.5,2229,421,9471.62
+P1355,Product 356,Toys,StyleHub,12983.69,0,4.7,3009,327,12983.69
+P1356,Product 357,Home & Kitchen,DailyBasket,9166.06,20,4.4,4751,64,7332.85
+P1357,Product 358,Grocery,DailyBasket,7651.4,15,1.1,2077,181,6503.69
+P1358,Product 359,Electronics,ZenLife,2472.79,30,4.1,3867,240,1730.95
+P1359,Product 360,Clothing,StyleHub,1039.39,10,2.6,4873,368,935.45
+P1360,Product 361,Books,UrbanNest,1852.09,40,4.5,443,23,1111.25
+P1361,Product 362,Electronics,TechTrend,3486.85,50,3.6,297,383,1743.42
+P1362,Product 363,Electronics,TechTrend,5190.29,10,4.3,4903,430,4671.26
+P1363,Product 364,Home & Kitchen,StyleHub,5774.93,20,3.0,844,454,4619.94
+P1364,Product 365,Toys,StyleHub,5259.54,5,3.1,1015,82,4996.56
+P1365,Product 366,Toys,TrueValue,3661.16,10,1.6,1384,469,3295.04
+P1366,Product 367,Sports,ZenLife,7694.4,30,4.1,1397,318,5386.08
+P1367,Product 368,Home & Kitchen,StyleHub,12396.59,20,2.7,553,184,9917.27
+P1368,Product 369,Clothing,TrueValue,4266.86,40,3.0,2350,438,2560.12
+P1369,Product 370,Toys,DailyBasket,14141.51,15,4.1,4516,315,12020.28
+P1370,Product 371,Books,ActiveGear,13112.59,30,3.4,1269,98,9178.81
+P1371,Product 372,Grocery,ActiveGear,2509.45,20,1.8,1260,61,2007.56
+P1372,Product 373,Home & Kitchen,DailyBasket,11815.3,30,3.4,184,285,8270.71
+P1373,Product 374,Grocery,PlayMore,8660.93,10,2.6,4563,476,7794.84
+P1374,Product 375,Electronics,TrueValue,8541.54,40,2.9,2410,21,5124.92
+P1375,Product 376,Books,TrueValue,5925.93,15,1.1,4431,458,5037.04
+P1376,Product 377,Books,DailyBasket,7566.68,20,1.8,2209,211,6053.34
+P1377,Product 378,Electronics,UrbanNest,6017.36,0,2.1,3672,125,6017.36
+P1378,Product 379,Home & Kitchen,SmartBuy,8141.56,50,3.9,4683,412,4070.78
+P1379,Product 380,Electronics,Prime Choice,9456.08,15,1.0,1881,498,8037.67
+P1380,Product 381,Grocery,DailyBasket,10146.8,0,2.6,4296,424,10146.8
+P1381,Product 382,Sports,StyleHub,8033.5,30,4.7,521,41,5623.45
+P1382,Product 383,Books,StyleHub,10848.91,5,1.4,1887,97,10306.46
+P1383,Product 384,Beauty,ZenLife,2204.18,15,3.1,2552,448,1873.55
+P1384,Product 385,Beauty,DailyBasket,3257.75,30,4.1,3809,30,2280.42
+P1385,Product 386,Grocery,ZenLife,12298.97,0,4.8,4883,157,12298.97
+P1386,Product 387,Clothing,DailyBasket,4904.99,10,4.0,4155,111,4414.49
+P1387,Product 388,Toys,TrueValue,440.14,10,3.9,4673,401,396.13
+P1388,Product 389,Electronics,Prime Choice,2390.64,5,4.3,4416,246,2271.11
+P1389,Product 390,Electronics,TrueValue,3431.08,50,2.8,3479,121,1715.54
+P1390,Product 391,Clothing,SmartBuy,14364.07,15,4.2,1409,272,12209.46
+P1391,Product 392,Clothing,ActiveGear,8637.89,15,1.0,1694,293,7342.21
+P1392,Product 393,Grocery,TechTrend,13997.62,15,4.7,4664,397,11897.98
+P1393,Product 394,Grocery,DailyBasket,8669.51,50,2.8,526,470,4334.76
+P1394,Product 395,Clothing,SmartBuy,7241.86,30,3.2,2660,472,5069.3
+P1395,Product 396,Books,ActiveGear,4773.86,40,2.0,2172,206,2864.32
+P1396,Product 397,Grocery,PlayMore,9134.53,40,4.0,4966,109,5480.72
+P1397,Product 398,Sports,Prime Choice,2173.19,5,1.3,279,439,2064.53
+P1398,Product 399,Grocery,ZenLife,13484.0,15,4.5,2964,277,11461.4
+P1399,Product 400,Electronics,ZenLife,12456.88,30,4.3,3977,450,8719.82
+P1400,Product 401,Grocery,TrueValue,4830.54,10,1.9,2669,55,4347.49
+P1401,Product 402,Books,StyleHub,14296.64,0,4.2,2893,374,14296.64
+P1402,Product 403,Clothing,ActiveGear,12395.32,30,4.1,1751,402,8676.72
+P1403,Product 404,Electronics,PlayMore,10027.64,50,3.5,3981,56,5013.82
+P1404,Product 405,Grocery,SmartBuy,1913.37,40,2.5,4769,427,1148.02
+P1405,Product 406,Books,Prime Choice,7225.17,40,2.1,2361,481,4335.1
+P1406,Product 407,Sports,ActiveGear,7640.51,10,1.9,4427,290,6876.46
+P1407,Product 408,Grocery,PlayMore,3564.25,10,2.3,4131,113,3207.82
+P1408,Product 409,Books,TechTrend,1290.56,50,4.6,1708,380,645.28
+P1409,Product 410,Sports,DailyBasket,11672.96,0,1.3,2686,384,11672.96
+P1410,Product 411,Clothing,ZenLife,1917.44,10,4.3,2895,307,1725.7
+P1411,Product 412,Grocery,SmartBuy,8954.53,5,2.4,4535,340,8506.8
+P1412,Product 413,Sports,ZenLife,14053.03,0,3.1,2776,476,14053.03
+P1413,Product 414,Electronics,SmartBuy,13153.84,10,4.2,1119,197,11838.46
+P1414,Product 415,Clothing,TrueValue,4237.79,20,4.5,2988,420,3390.23
+P1415,Product 416,Electronics,StyleHub,12786.44,30,2.4,4259,320,8950.51
+P1416,Product 417,Beauty,SmartBuy,103.95,10,2.8,4243,178,93.56
+P1417,Product 418,Home & Kitchen,ZenLife,362.57,5,2.7,194,384,344.44
+P1418,Product 419,Grocery,TrueValue,9077.64,15,1.1,662,218,7715.99
+P1419,Product 420,Sports,SmartBuy,5534.86,10,2.2,479,276,4981.37
+P1420,Product 421,Home & Kitchen,TechTrend,5857.65,40,2.8,4218,436,3514.59
+P1421,Product 422,Home & Kitchen,StyleHub,8509.74,40,2.6,1423,15,5105.84
+P1422,Product 423,Sports,SmartBuy,2956.75,40,3.9,2708,491,1774.05
+P1423,Product 424,Clothing,TrueValue,3254.37,15,2.5,3175,378,2766.21
+P1424,Product 425,Grocery,ActiveGear,7320.05,40,3.0,3814,60,4392.03
+P1425,Product 426,Beauty,UrbanNest,11338.13,20,2.7,2014,53,9070.5
+P1426,Product 427,Electronics,PlayMore,9330.14,10,4.0,3789,167,8397.13
+P1427,Product 428,Books,UrbanNest,4529.89,50,4.5,4805,25,2264.95
+P1428,Product 429,Electronics,UrbanNest,6511.45,40,3.1,2443,335,3906.87
+P1429,Product 430,Books,Prime Choice,2642.08,0,4.2,911,475,2642.08
+P1430,Product 431,Electronics,TechTrend,1211.06,50,2.2,3213,64,605.53
+P1431,Product 432,Sports,ActiveGear,11761.95,15,3.2,2364,99,9997.66
+P1432,Product 433,Beauty,DailyBasket,4053.54,20,2.4,3629,73,3242.83
+P1433,Product 434,Grocery,SmartBuy,2747.9,0,2.7,3472,191,2747.9
+P1434,Product 435,Books,PlayMore,10404.8,0,3.9,680,170,10404.8
+P1435,Product 436,Grocery,StyleHub,9308.59,0,4.5,4651,272,9308.59
+P1436,Product 437,Grocery,ActiveGear,9534.16,0,1.5,609,376,9534.16
+P1437,Product 438,Grocery,ZenLife,3509.76,50,3.5,2156,186,1754.88
+P1438,Product 439,Toys,DailyBasket,3565.65,50,3.3,3866,22,1782.82
+P1439,Product 440,Clothing,Prime Choice,3389.18,10,1.5,371,390,3050.26
+P1440,Product 441,Electronics,Prime Choice,2688.09,40,1.8,615,427,1612.85
+P1441,Product 442,Grocery,ActiveGear,9869.94,30,2.2,2253,180,6908.96
+P1442,Product 443,Electronics,TrueValue,12735.28,10,1.7,4942,326,11461.75
+P1443,Product 444,Grocery,UrbanNest,10892.05,10,2.0,4138,107,9802.84
+P1444,Product 445,Books,ZenLife,11901.99,20,2.1,864,334,9521.59
+P1445,Product 446,Clothing,Prime Choice,6130.9,20,2.3,1268,161,4904.72
+P1446,Product 447,Clothing,PlayMore,9845.38,40,4.0,784,301,5907.23
+P1447,Product 448,Sports,Prime Choice,5377.47,30,3.3,4571,492,3764.23
+P1448,Product 449,Toys,StyleHub,7929.54,20,4.9,4178,451,6343.63
+P1449,Product 450,Sports,SmartBuy,7275.84,40,2.7,2237,205,4365.5
+P1450,Product 451,Sports,Prime Choice,2734.8,40,4.0,4054,77,1640.88
+P1451,Product 452,Sports,StyleHub,5866.86,50,4.5,4895,15,2933.43
+P1452,Product 453,Sports,ActiveGear,14460.92,5,3.7,935,326,13737.87
+P1453,Product 454,Sports,ActiveGear,3803.09,50,2.6,3980,95,1901.54
+P1454,Product 455,Beauty,DailyBasket,2092.81,30,4.0,2338,146,1464.97
+P1455,Product 456,Clothing,Prime Choice,6336.27,20,1.8,325,1,5069.02
+P1456,Product 457,Sports,PlayMore,11875.82,30,2.3,1534,9,8313.07
+P1457,Product 458,Grocery,Prime Choice,8773.59,10,3.2,3480,433,7896.23
+P1458,Product 459,Clothing,PlayMore,10246.21,10,3.3,3861,124,9221.59
+P1459,Product 460,Clothing,TechTrend,2925.64,30,1.1,1985,80,2047.95
+P1460,Product 461,Home & Kitchen,DailyBasket,9321.95,5,4.8,4932,484,8855.85
+P1461,Product 462,Beauty,TechTrend,4919.48,5,3.8,4603,139,4673.51
+P1462,Product 463,Sports,Prime Choice,12530.95,50,3.0,2778,325,6265.48
+P1463,Product 464,Electronics,DailyBasket,9476.18,30,4.7,1270,149,6633.33
+P1464,Product 465,Books,TechTrend,3062.16,20,2.8,640,287,2449.73
+P1465,Product 466,Toys,UrbanNest,1061.85,50,4.9,4703,360,530.92
+P1466,Product 467,Grocery,Prime Choice,734.28,15,3.0,4078,339,624.14
+P1467,Product 468,Electronics,TechTrend,5633.36,5,1.5,4661,128,5351.69
+P1468,Product 469,Beauty,UrbanNest,4060.45,0,4.1,1367,437,4060.45
+P1469,Product 470,Books,UrbanNest,9726.39,50,3.7,4042,238,4863.2
+P1470,Product 471,Beauty,ActiveGear,7539.57,10,4.1,2575,57,6785.61
+P1471,Product 472,Grocery,Prime Choice,4062.95,50,4.8,3603,197,2031.48
+P1472,Product 473,Clothing,UrbanNest,2322.79,30,4.1,1581,210,1625.95
+P1473,Product 474,Books,ActiveGear,1994.4,0,3.4,1986,401,1994.4
+P1474,Product 475,Clothing,TechTrend,12983.3,30,4.4,2240,389,9088.31
+P1475,Product 476,Grocery,StyleHub,3727.07,40,3.7,3966,44,2236.24
+P1476,Product 477,Electronics,Prime Choice,9810.14,10,2.6,2105,96,8829.13
+P1477,Product 478,Grocery,DailyBasket,12179.03,10,4.5,128,278,10961.13
+P1478,Product 479,Electronics,PlayMore,9249.43,5,1.9,4801,22,8786.96
+P1479,Product 480,Books,PlayMore,12907.38,50,3.9,3996,409,6453.69
+P1480,Product 481,Books,TechTrend,5946.06,5,4.5,851,460,5648.76
+P1481,Product 482,Sports,TrueValue,14347.67,0,3.9,4103,390,14347.67
+P1482,Product 483,Beauty,TrueValue,2082.99,50,3.8,2076,334,1041.49
+P1483,Product 484,Sports,TechTrend,1621.13,40,4.0,2994,43,972.68
+P1484,Product 485,Beauty,UrbanNest,9914.17,30,2.9,3744,26,6939.92
+P1485,Product 486,Sports,Prime Choice,14148.13,40,4.5,2756,281,8488.88
+P1486,Product 487,Clothing,PlayMore,12152.17,10,1.8,1644,96,10936.95
+P1487,Product 488,Books,PlayMore,1237.69,0,1.5,4371,462,1237.69
+P1488,Product 489,Electronics,UrbanNest,4261.86,15,2.1,3144,35,3622.58
+P1489,Product 490,Beauty,PlayMore,13961.68,0,3.1,242,108,13961.68
+P1490,Product 491,Grocery,DailyBasket,3869.82,20,3.0,4085,54,3095.86
+P1491,Product 492,Beauty,Prime Choice,11739.22,0,4.3,170,191,11739.22
+P1492,Product 493,Electronics,SmartBuy,12394.29,40,2.6,652,218,7436.57
+P1493,Product 494,Sports,PlayMore,7481.73,20,2.9,3512,184,5985.38
+P1494,Product 495,Beauty,TechTrend,5855.99,20,1.1,1499,68,4684.79
+P1495,Product 496,Toys,DailyBasket,6806.3,50,2.6,2099,316,3403.15
+P1496,Product 497,Clothing,PlayMore,3481.0,50,3.6,2158,129,1740.5
+P1497,Product 498,Books,DailyBasket,13351.81,20,1.1,1972,54,10681.45
+P1498,Product 499,Electronics,ActiveGear,6813.68,15,2.1,3925,377,5791.63
+P1499,Product 500,Books,SmartBuy,13248.53,50,1.8,2258,96,6624.26
+P1500,Product 501,Toys,ZenLife,1673.94,0,1.2,4039,335,1673.94
+P1501,Product 502,Beauty,TechTrend,14825.29,40,2.9,2035,86,8895.17
+P1502,Product 503,Beauty,TechTrend,6704.21,0,1.7,3271,293,6704.21
+P1503,Product 504,Grocery,Prime Choice,811.73,15,4.0,857,118,689.97
+P1504,Product 505,Toys,DailyBasket,665.56,10,4.4,3823,207,599.0
+P1505,Product 506,Electronics,UrbanNest,11218.23,5,3.2,1049,333,10657.32
+P1506,Product 507,Grocery,TechTrend,9919.29,40,4.9,3990,412,5951.57
+P1507,Product 508,Clothing,DailyBasket,12051.55,50,2.8,298,153,6025.78
+P1508,Product 509,Grocery,DailyBasket,1669.08,40,3.1,923,34,1001.45
+P1509,Product 510,Home & Kitchen,StyleHub,629.04,0,5.0,4232,78,629.04
+P1510,Product 511,Electronics,StyleHub,7677.34,5,1.9,4306,66,7293.47
+P1511,Product 512,Home & Kitchen,ZenLife,5874.56,30,4.8,2799,342,4112.19
+P1512,Product 513,Toys,ActiveGear,6982.47,30,1.2,4875,412,4887.73
+P1513,Product 514,Sports,ZenLife,14874.66,50,2.8,4062,33,7437.33
+P1514,Product 515,Home & Kitchen,PlayMore,14564.15,15,1.3,4045,96,12379.53
+P1515,Product 516,Clothing,UrbanNest,14140.44,30,3.9,1802,168,9898.31
+P1516,Product 517,Grocery,PlayMore,11779.04,40,3.4,2713,168,7067.42
+P1517,Product 518,Sports,TrueValue,5386.49,30,3.8,4506,150,3770.54
+P1518,Product 519,Grocery,PlayMore,6240.16,10,2.5,2853,70,5616.14
+P1519,Product 520,Home & Kitchen,Prime Choice,8288.83,10,2.5,2657,2,7459.95
+P1520,Product 521,Grocery,PlayMore,12474.79,50,1.2,4522,313,6237.4
+P1521,Product 522,Toys,ZenLife,1122.89,10,2.4,3346,31,1010.6
+P1522,Product 523,Sports,TechTrend,6421.45,30,4.7,1471,286,4495.01
+P1523,Product 524,Toys,TechTrend,1330.09,15,2.5,2949,81,1130.58
+P1524,Product 525,Home & Kitchen,StyleHub,7767.91,20,4.3,941,42,6214.33
+P1525,Product 526,Toys,UrbanNest,13493.52,20,4.4,1907,390,10794.82
+P1526,Product 527,Clothing,UrbanNest,11758.81,50,2.5,4837,104,5879.4
+P1527,Product 528,Home & Kitchen,Prime Choice,3494.08,5,3.5,1243,0,3319.38
+P1528,Product 529,Home & Kitchen,ZenLife,14642.24,20,1.4,4423,60,11713.79
+P1529,Product 530,Home & Kitchen,StyleHub,10043.19,20,1.4,1466,269,8034.55
+P1530,Product 531,Electronics,TrueValue,254.38,10,1.2,3957,179,228.94
+P1531,Product 532,Grocery,UrbanNest,3904.92,10,3.3,1966,223,3514.43
+P1532,Product 533,Electronics,TechTrend,3983.89,30,2.7,375,5,2788.72
+P1533,Product 534,Electronics,PlayMore,1130.96,50,3.2,262,102,565.48
+P1534,Product 535,Clothing,PlayMore,14401.37,5,3.1,4362,9,13681.3
+P1535,Product 536,Sports,StyleHub,7225.48,50,2.4,3388,70,3612.74
+P1536,Product 537,Grocery,ZenLife,13447.53,0,3.7,3395,89,13447.53
+P1537,Product 538,Toys,ZenLife,4900.33,40,4.0,1944,225,2940.2
+P1538,Product 539,Beauty,ActiveGear,1965.11,5,1.1,1893,157,1866.85
+P1539,Product 540,Home & Kitchen,SmartBuy,7167.08,5,1.8,3634,227,6808.73
+P1540,Product 541,Toys,UrbanNest,1797.07,15,3.9,1652,404,1527.51
+P1541,Product 542,Home & Kitchen,ZenLife,7341.12,50,2.5,4141,125,3670.56
+P1542,Product 543,Clothing,TechTrend,13812.35,30,3.6,3892,443,9668.64
+P1543,Product 544,Home & Kitchen,StyleHub,7858.97,15,2.4,599,208,6680.12
+P1544,Product 545,Electronics,TrueValue,9285.46,5,2.6,4815,96,8821.19
+P1545,Product 546,Grocery,ActiveGear,2433.07,5,1.6,1912,73,2311.42
+P1546,Product 547,Beauty,DailyBasket,750.7,5,2.0,1292,114,713.16
+P1547,Product 548,Books,Prime Choice,1750.15,20,3.4,600,190,1400.12
+P1548,Product 549,Home & Kitchen,TrueValue,9017.72,50,2.7,380,494,4508.86
+P1549,Product 550,Toys,DailyBasket,1514.77,40,4.1,4213,169,908.86
+P1550,Product 551,Electronics,PlayMore,5701.67,40,4.4,3637,306,3421.0
+P1551,Product 552,Books,Prime Choice,8295.92,15,3.2,2163,447,7051.53
+P1552,Product 553,Beauty,UrbanNest,5890.32,5,4.0,4355,203,5595.8
+P1553,Product 554,Books,TechTrend,2538.05,40,2.2,1098,55,1522.83
+P1554,Product 555,Electronics,Prime Choice,4178.76,10,2.7,365,207,3760.88
+P1555,Product 556,Grocery,SmartBuy,13931.86,50,3.9,2570,40,6965.93
+P1556,Product 557,Grocery,DailyBasket,10171.81,40,2.5,3419,31,6103.09
+P1557,Product 558,Sports,UrbanNest,7490.61,30,3.4,2476,14,5243.43
+P1558,Product 559,Grocery,SmartBuy,288.46,50,1.7,790,61,144.23
+P1559,Product 560,Sports,PlayMore,14886.98,30,3.4,3569,154,10420.89
+P1560,Product 561,Books,SmartBuy,10104.35,40,4.4,746,283,6062.61
+P1561,Product 562,Clothing,ActiveGear,4821.46,10,4.5,312,208,4339.31
+P1562,Product 563,Toys,ActiveGear,13200.98,30,3.9,4633,319,9240.69
+P1563,Product 564,Toys,StyleHub,3949.89,20,4.0,920,493,3159.91
+P1564,Product 565,Books,TrueValue,8205.39,40,3.2,1077,186,4923.23
+P1565,Product 566,Home & Kitchen,TrueValue,9577.09,20,3.3,2829,497,7661.67
+P1566,Product 567,Home & Kitchen,UrbanNest,3393.07,40,1.5,2381,441,2035.84
+P1567,Product 568,Grocery,PlayMore,14678.1,0,2.8,3618,129,14678.1
+P1568,Product 569,Toys,ZenLife,11247.81,0,2.8,797,126,11247.81
+P1569,Product 570,Toys,ActiveGear,8410.97,0,4.8,4443,291,8410.97
+P1570,Product 571,Sports,UrbanNest,2790.04,30,2.7,272,113,1953.03
+P1571,Product 572,Clothing,ZenLife,901.54,20,3.2,3010,198,721.23
+P1572,Product 573,Electronics,TrueValue,4868.21,20,3.1,4815,12,3894.57
+P1573,Product 574,Home & Kitchen,StyleHub,11322.24,20,3.5,1773,270,9057.79
+P1574,Product 575,Toys,SmartBuy,4112.31,10,4.0,2547,88,3701.08
+P1575,Product 576,Sports,ActiveGear,8138.93,20,1.9,3164,214,6511.14
+P1576,Product 577,Beauty,UrbanNest,10946.14,10,3.1,4780,443,9851.53
+P1577,Product 578,Sports,Prime Choice,1707.47,0,4.3,4717,277,1707.47
+P1578,Product 579,Home & Kitchen,ZenLife,10310.63,0,2.9,946,446,10310.63
+P1579,Product 580,Home & Kitchen,SmartBuy,1467.97,30,2.1,2665,473,1027.58
+P1580,Product 581,Sports,ActiveGear,14480.4,40,3.6,506,480,8688.24
+P1581,Product 582,Electronics,TrueValue,7376.56,0,4.3,243,202,7376.56
+P1582,Product 583,Books,PlayMore,2344.22,40,1.3,505,73,1406.53
+P1583,Product 584,Home & Kitchen,ZenLife,5200.86,40,4.1,4517,24,3120.52
+P1584,Product 585,Sports,TrueValue,6259.32,50,4.3,3158,100,3129.66
+P1585,Product 586,Toys,ActiveGear,11396.71,30,2.8,3590,175,7977.7
+P1586,Product 587,Sports,ZenLife,11176.76,5,4.9,1872,426,10617.92
+P1587,Product 588,Clothing,SmartBuy,9217.53,5,4.1,3793,116,8756.65
+P1588,Product 589,Books,ActiveGear,1677.47,15,4.1,1192,165,1425.85
+P1589,Product 590,Beauty,DailyBasket,2357.54,50,4.0,4425,40,1178.77
+P1590,Product 591,Electronics,UrbanNest,1496.07,30,1.6,4745,428,1047.25
+P1591,Product 592,Grocery,SmartBuy,8699.45,15,1.9,1464,343,7394.53
+P1592,Product 593,Beauty,ZenLife,13169.24,15,2.9,390,423,11193.85
+P1593,Product 594,Books,PlayMore,6563.06,50,2.1,4476,365,3281.53
+P1594,Product 595,Books,TrueValue,2495.8,5,2.7,3377,119,2371.01
+P1595,Product 596,Books,Prime Choice,8414.39,30,4.6,4837,96,5890.07
+P1596,Product 597,Beauty,TrueValue,12194.92,5,4.3,4915,144,11585.17
+P1597,Product 598,Toys,ZenLife,11151.25,15,3.5,672,215,9478.56
+P1598,Product 599,Books,TrueValue,13233.5,30,4.4,2560,228,9263.45
+P1599,Product 600,Sports,UrbanNest,4240.02,15,4.1,1211,312,3604.02
+P1600,Product 601,Beauty,ActiveGear,2989.11,20,2.7,929,129,2391.29
+P1601,Product 602,Grocery,Prime Choice,13209.15,50,1.8,1539,351,6604.58
+P1602,Product 603,Books,TechTrend,9897.31,40,3.1,912,376,5938.39
+P1603,Product 604,Sports,ZenLife,4732.15,30,3.9,643,317,3312.5
+P1604,Product 605,Toys,StyleHub,11160.73,30,2.7,4522,471,7812.51
+P1605,Product 606,Clothing,TechTrend,12245.08,40,3.7,501,136,7347.05
+P1606,Product 607,Toys,TrueValue,9262.79,15,1.4,729,323,7873.37
+P1607,Product 608,Grocery,ZenLife,10349.16,20,4.0,1283,336,8279.33
+P1608,Product 609,Books,DailyBasket,5690.75,10,4.3,2118,272,5121.68
+P1609,Product 610,Grocery,StyleHub,8126.1,40,3.8,4552,116,4875.66
+P1610,Product 611,Beauty,Prime Choice,7909.5,50,4.9,4386,305,3954.75
+P1611,Product 612,Home & Kitchen,PlayMore,12735.76,5,4.3,3836,367,12098.97
+P1612,Product 613,Books,DailyBasket,12615.3,15,4.6,919,93,10723.0
+P1613,Product 614,Home & Kitchen,TechTrend,12506.77,40,4.7,4050,167,7504.06
+P1614,Product 615,Sports,ActiveGear,263.38,40,4.2,2339,441,158.03
+P1615,Product 616,Clothing,UrbanNest,11267.98,30,3.7,755,202,7887.59
+P1616,Product 617,Electronics,PlayMore,11404.04,5,1.0,1869,340,10833.84
+P1617,Product 618,Grocery,DailyBasket,10207.52,5,2.9,4472,148,9697.14
+P1618,Product 619,Toys,ActiveGear,11368.1,50,3.3,507,401,5684.05
+P1619,Product 620,Clothing,ActiveGear,12645.2,5,2.2,1436,182,12012.94
+P1620,Product 621,Books,ZenLife,7107.22,40,2.3,2575,412,4264.33
+P1621,Product 622,Home & Kitchen,DailyBasket,7580.05,10,4.8,3426,151,6822.04
+P1622,Product 623,Toys,Prime Choice,1957.36,0,4.6,558,73,1957.36
+P1623,Product 624,Home & Kitchen,TrueValue,5841.49,15,4.4,3102,364,4965.27
+P1624,Product 625,Beauty,StyleHub,9685.78,0,2.6,4516,400,9685.78
+P1625,Product 626,Home & Kitchen,StyleHub,11727.74,40,1.1,3622,273,7036.64
+P1626,Product 627,Beauty,TechTrend,3335.63,0,1.3,4399,41,3335.63
+P1627,Product 628,Sports,TechTrend,2152.7,40,2.2,4057,495,1291.62
+P1628,Product 629,Toys,StyleHub,9978.99,0,1.1,3715,211,9978.99
+P1629,Product 630,Toys,Prime Choice,127.01,5,1.1,1301,100,120.66
+P1630,Product 631,Electronics,UrbanNest,2756.93,20,4.7,2155,44,2205.54
+P1631,Product 632,Books,SmartBuy,532.19,5,3.8,692,81,505.58
+P1632,Product 633,Beauty,TrueValue,2585.76,5,2.2,4350,16,2456.47
+P1633,Product 634,Electronics,UrbanNest,2800.84,50,1.5,1478,72,1400.42
+P1634,Product 635,Home & Kitchen,ZenLife,5875.72,30,3.0,256,13,4113.0
+P1635,Product 636,Home & Kitchen,SmartBuy,6094.08,30,1.0,2430,432,4265.86
+P1636,Product 637,Electronics,SmartBuy,13126.39,0,4.8,441,156,13126.39
+P1637,Product 638,Toys,DailyBasket,7700.14,40,2.7,1881,222,4620.08
+P1638,Product 639,Home & Kitchen,Prime Choice,10878.45,50,2.6,2646,131,5439.22
+P1639,Product 640,Grocery,Prime Choice,1650.75,5,2.6,3820,337,1568.21
+P1640,Product 641,Sports,SmartBuy,3458.26,50,1.3,4677,403,1729.13
+P1641,Product 642,Sports,DailyBasket,10573.56,0,3.6,1735,375,10573.56
+P1642,Product 643,Grocery,TrueValue,885.83,30,3.9,3735,375,620.08
+P1643,Product 644,Electronics,SmartBuy,7349.79,20,3.7,2645,46,5879.83
+P1644,Product 645,Grocery,PlayMore,9030.2,15,1.6,18,106,7675.67
+P1645,Product 646,Beauty,TechTrend,9071.57,0,3.3,1124,107,9071.57
+P1646,Product 647,Beauty,TechTrend,440.72,50,3.3,3985,264,220.36
+P1647,Product 648,Electronics,UrbanNest,4898.73,20,4.5,2654,204,3918.98
+P1648,Product 649,Grocery,ZenLife,9583.35,15,2.5,2080,78,8145.85
+P1649,Product 650,Beauty,TechTrend,2319.25,10,2.5,1547,154,2087.33
+P1650,Product 651,Toys,ActiveGear,10461.39,0,3.5,861,270,10461.39
+P1651,Product 652,Grocery,UrbanNest,11214.03,0,3.5,154,475,11214.03
+P1652,Product 653,Toys,TechTrend,14731.32,10,2.9,3494,484,13258.19
+P1653,Product 654,Beauty,ZenLife,3225.86,10,2.8,904,246,2903.27
+P1654,Product 655,Sports,Prime Choice,12394.27,0,3.0,1269,18,12394.27
+P1655,Product 656,Beauty,Prime Choice,7851.94,10,4.4,404,345,7066.75
+P1656,Product 657,Toys,TrueValue,5663.97,5,2.8,843,435,5380.77
+P1657,Product 658,Clothing,SmartBuy,1922.54,15,4.8,1782,25,1634.16
+P1658,Product 659,Books,PlayMore,11058.77,15,3.0,1564,216,9399.95
+P1659,Product 660,Home & Kitchen,Prime Choice,3613.51,15,4.8,1184,153,3071.48
+P1660,Product 661,Grocery,DailyBasket,5633.56,5,4.3,746,153,5351.88
+P1661,Product 662,Clothing,TechTrend,1030.94,40,2.4,1725,173,618.56
+P1662,Product 663,Beauty,DailyBasket,12040.17,10,4.5,3188,91,10836.15
+P1663,Product 664,Sports,ZenLife,11521.94,20,1.4,270,432,9217.55
+P1664,Product 665,Electronics,Prime Choice,11030.61,10,4.7,4865,337,9927.55
+P1665,Product 666,Beauty,PlayMore,4561.01,0,3.5,3956,479,4561.01
+P1666,Product 667,Sports,ZenLife,2684.03,30,1.2,171,180,1878.82
+P1667,Product 668,Books,ActiveGear,9599.18,50,3.6,273,130,4799.59
+P1668,Product 669,Beauty,ActiveGear,7492.38,50,4.9,2306,449,3746.19
+P1669,Product 670,Toys,DailyBasket,2755.14,15,1.3,1158,480,2341.87
+P1670,Product 671,Electronics,SmartBuy,10319.76,10,3.2,1706,297,9287.78
+P1671,Product 672,Sports,UrbanNest,14867.77,20,4.0,1771,274,11894.22
+P1672,Product 673,Sports,SmartBuy,11233.32,0,4.2,421,272,11233.32
+P1673,Product 674,Sports,TrueValue,11125.54,5,2.7,1209,491,10569.26
+P1674,Product 675,Books,SmartBuy,14259.61,40,1.8,4675,416,8555.77
+P1675,Product 676,Beauty,TrueValue,3122.95,5,1.2,890,75,2966.8
+P1676,Product 677,Books,TrueValue,8526.26,20,3.3,4817,176,6821.01
+P1677,Product 678,Grocery,PlayMore,14696.72,0,2.8,3267,183,14696.72
+P1678,Product 679,Home & Kitchen,Prime Choice,2562.05,15,4.8,4976,318,2177.74
+P1679,Product 680,Home & Kitchen,PlayMore,10533.45,10,1.2,1473,130,9480.11
+P1680,Product 681,Grocery,TrueValue,8828.16,0,3.7,3243,362,8828.16
+P1681,Product 682,Beauty,ZenLife,8838.12,50,1.1,4478,48,4419.06
+P1682,Product 683,Toys,ActiveGear,10494.99,40,1.7,2181,54,6296.99
+P1683,Product 684,Books,TrueValue,13951.22,5,2.8,1449,153,13253.66
+P1684,Product 685,Electronics,PlayMore,11760.25,40,2.8,3096,354,7056.15
+P1685,Product 686,Sports,ZenLife,935.48,40,3.7,3256,199,561.29
+P1686,Product 687,Sports,PlayMore,12805.5,20,4.6,3156,307,10244.4
+P1687,Product 688,Beauty,SmartBuy,3459.79,20,3.6,1590,355,2767.83
+P1688,Product 689,Toys,TechTrend,5715.4,10,4.8,4239,372,5143.86
+P1689,Product 690,Home & Kitchen,DailyBasket,6979.28,20,4.5,3981,117,5583.42
+P1690,Product 691,Home & Kitchen,UrbanNest,7264.98,20,3.3,1435,262,5811.98
+P1691,Product 692,Sports,PlayMore,6583.62,0,4.3,223,45,6583.62
+P1692,Product 693,Beauty,UrbanNest,14066.5,50,3.6,219,301,7033.25
+P1693,Product 694,Books,StyleHub,10619.39,15,1.3,4274,355,9026.48
+P1694,Product 695,Home & Kitchen,PlayMore,9504.07,10,4.0,1654,399,8553.66
+P1695,Product 696,Books,TechTrend,841.7,0,1.4,4528,407,841.7
+P1696,Product 697,Toys,UrbanNest,13568.21,15,3.4,264,188,11532.98
+P1697,Product 698,Home & Kitchen,TrueValue,13649.82,40,3.8,953,309,8189.89
+P1698,Product 699,Home & Kitchen,PlayMore,11724.95,0,1.3,4524,317,11724.95
+P1699,Product 700,Clothing,Prime Choice,203.74,30,1.9,3733,128,142.62
+P1700,Product 701,Home & Kitchen,DailyBasket,952.53,0,4.7,2774,48,952.53
+P1701,Product 702,Grocery,TechTrend,3455.06,20,3.5,3124,24,2764.05
+P1702,Product 703,Electronics,UrbanNest,2056.24,15,2.0,479,265,1747.8
+P1703,Product 704,Grocery,TechTrend,6042.06,10,3.8,3514,117,5437.85
+P1704,Product 705,Beauty,ZenLife,13847.01,10,3.4,1353,463,12462.31
+P1705,Product 706,Beauty,DailyBasket,7133.17,15,3.0,3322,143,6063.19
+P1706,Product 707,Books,TrueValue,298.71,20,4.9,3878,441,238.97
+P1707,Product 708,Grocery,PlayMore,4312.19,5,3.7,889,199,4096.58
+P1708,Product 709,Grocery,PlayMore,763.51,0,2.5,3854,156,763.51
+P1709,Product 710,Grocery,PlayMore,639.72,20,4.2,924,486,511.78
+P1710,Product 711,Toys,DailyBasket,4207.5,30,4.5,2170,347,2945.25
+P1711,Product 712,Home & Kitchen,Prime Choice,4205.9,50,1.5,1902,133,2102.95
+P1712,Product 713,Electronics,StyleHub,11827.97,40,1.8,4873,399,7096.78
+P1713,Product 714,Books,ActiveGear,14625.01,15,1.9,2395,147,12431.26
+P1714,Product 715,Grocery,SmartBuy,5630.36,50,3.8,28,335,2815.18
+P1715,Product 716,Grocery,UrbanNest,6489.84,0,3.4,34,70,6489.84
+P1716,Product 717,Clothing,Prime Choice,12687.21,10,3.5,3589,232,11418.49
+P1717,Product 718,Books,TrueValue,4094.54,40,4.8,2670,333,2456.72
+P1718,Product 719,Grocery,UrbanNest,2429.25,50,4.1,3365,298,1214.62
+P1719,Product 720,Books,PlayMore,12810.89,5,1.5,588,153,12170.35
+P1720,Product 721,Home & Kitchen,TechTrend,791.91,50,2.4,3218,89,395.96
+P1721,Product 722,Clothing,TrueValue,9333.14,30,2.7,3138,333,6533.2
+P1722,Product 723,Books,UrbanNest,8473.26,10,2.6,903,198,7625.93
+P1723,Product 724,Electronics,PlayMore,5253.56,15,3.7,4086,160,4465.53
+P1724,Product 725,Electronics,UrbanNest,4795.64,0,4.6,2169,25,4795.64
+P1725,Product 726,Beauty,TechTrend,11600.45,15,2.2,339,120,9860.38
+P1726,Product 727,Clothing,PlayMore,1386.81,40,3.2,4270,300,832.09
+P1727,Product 728,Clothing,StyleHub,3627.32,0,4.2,1714,211,3627.32
+P1728,Product 729,Beauty,Prime Choice,11013.22,20,2.7,4692,62,8810.58
+P1729,Product 730,Books,ZenLife,8269.53,5,1.7,4546,450,7856.05
+P1730,Product 731,Clothing,SmartBuy,2006.15,20,2.9,556,435,1604.92
+P1731,Product 732,Electronics,DailyBasket,13243.7,20,1.2,3087,67,10594.96
+P1732,Product 733,Electronics,SmartBuy,5961.77,15,4.8,3266,252,5067.5
+P1733,Product 734,Grocery,TrueValue,12435.07,40,1.3,3567,409,7461.04
+P1734,Product 735,Home & Kitchen,SmartBuy,11836.71,5,2.8,2056,458,11244.87
+P1735,Product 736,Clothing,PlayMore,9403.56,50,3.1,3899,1,4701.78
+P1736,Product 737,Books,StyleHub,7467.26,0,4.9,1016,397,7467.26
+P1737,Product 738,Beauty,ZenLife,14695.29,0,1.7,2062,107,14695.29
+P1738,Product 739,Beauty,Prime Choice,2259.12,30,1.5,838,285,1581.38
+P1739,Product 740,Books,Prime Choice,10904.55,10,1.0,1637,48,9814.09
+P1740,Product 741,Toys,TechTrend,2947.93,30,1.6,4321,139,2063.55
+P1741,Product 742,Sports,DailyBasket,5139.46,50,1.8,3496,217,2569.73
+P1742,Product 743,Home & Kitchen,UrbanNest,4698.92,30,3.5,1813,43,3289.24
+P1743,Product 744,Beauty,StyleHub,14210.78,0,1.9,3479,416,14210.78
+P1744,Product 745,Clothing,UrbanNest,14513.57,15,1.1,1451,268,12336.53
+P1745,Product 746,Home & Kitchen,ZenLife,2826.11,20,4.3,2313,77,2260.89
+P1746,Product 747,Clothing,SmartBuy,427.35,40,2.5,1514,215,256.41
+P1747,Product 748,Toys,Prime Choice,10827.84,20,2.4,1231,381,8662.27
+P1748,Product 749,Electronics,ZenLife,6327.47,20,2.2,1645,97,5061.98
+P1749,Product 750,Home & Kitchen,SmartBuy,1422.81,5,4.9,2999,235,1351.67
+P1750,Product 751,Grocery,Prime Choice,10287.62,0,1.7,3440,281,10287.62
+P1751,Product 752,Beauty,SmartBuy,8221.62,50,4.6,4056,148,4110.81
+P1752,Product 753,Home & Kitchen,DailyBasket,14709.68,50,4.1,305,411,7354.84
+P1753,Product 754,Home & Kitchen,StyleHub,3487.63,40,1.3,3536,303,2092.58
+P1754,Product 755,Home & Kitchen,TrueValue,6118.67,15,4.9,1723,483,5200.87
+P1755,Product 756,Sports,ZenLife,8183.48,5,2.1,1689,423,7774.31
+P1756,Product 757,Home & Kitchen,ZenLife,11896.12,10,1.4,1517,65,10706.51
+P1757,Product 758,Clothing,ActiveGear,8277.24,15,4.3,3917,233,7035.65
+P1758,Product 759,Electronics,PlayMore,9231.83,30,3.8,419,456,6462.28
+P1759,Product 760,Toys,DailyBasket,3468.82,15,3.5,2936,86,2948.5
+P1760,Product 761,Books,DailyBasket,12718.94,15,1.6,3862,78,10811.1
+P1761,Product 762,Home & Kitchen,UrbanNest,6486.02,20,2.9,4229,204,5188.82
+P1762,Product 763,Beauty,SmartBuy,2199.44,15,4.1,1450,278,1869.52
+P1763,Product 764,Home & Kitchen,PlayMore,9996.06,50,2.2,3096,336,4998.03
+P1764,Product 765,Beauty,StyleHub,3318.96,30,2.2,3261,253,2323.27
+P1765,Product 766,Clothing,StyleHub,1552.78,30,1.0,1164,303,1086.95
+P1766,Product 767,Beauty,DailyBasket,12943.47,0,1.7,1869,379,12943.47
+P1767,Product 768,Grocery,StyleHub,6955.88,15,4.5,1819,129,5912.5
+P1768,Product 769,Books,ActiveGear,11264.08,20,2.8,2705,83,9011.26
+P1769,Product 770,Electronics,ZenLife,4429.05,15,4.9,3515,275,3764.69
+P1770,Product 771,Beauty,TechTrend,11825.64,10,2.6,1342,186,10643.08
+P1771,Product 772,Beauty,TrueValue,1766.96,10,3.9,2226,45,1590.26
+P1772,Product 773,Electronics,UrbanNest,5403.36,20,2.1,1079,386,4322.69
+P1773,Product 774,Books,SmartBuy,14673.1,0,2.5,4206,182,14673.1
+P1774,Product 775,Home & Kitchen,TrueValue,11930.24,0,1.8,4563,267,11930.24
+P1775,Product 776,Beauty,SmartBuy,7508.61,30,2.4,2779,295,5256.03
+P1776,Product 777,Electronics,Prime Choice,5162.02,30,3.2,2528,321,3613.41
+P1777,Product 778,Grocery,TrueValue,13094.69,5,5.0,813,99,12439.96
+P1778,Product 779,Grocery,TechTrend,8217.78,20,3.7,2031,77,6574.22
+P1779,Product 780,Clothing,DailyBasket,11400.29,15,1.8,322,271,9690.25
+P1780,Product 781,Electronics,ActiveGear,11335.96,40,1.2,2969,338,6801.58
+P1781,Product 782,Clothing,ZenLife,366.41,20,1.5,903,161,293.13
+P1782,Product 783,Grocery,ZenLife,1980.31,5,3.3,1541,43,1881.29
+P1783,Product 784,Books,ActiveGear,9928.14,30,4.1,3503,237,6949.7
+P1784,Product 785,Home & Kitchen,PlayMore,2507.3,20,4.8,2653,133,2005.84
+P1785,Product 786,Electronics,Prime Choice,3906.11,20,1.1,2476,460,3124.89
+P1786,Product 787,Toys,SmartBuy,14204.85,30,3.1,3340,191,9943.4
+P1787,Product 788,Grocery,TechTrend,8446.28,50,2.9,4243,355,4223.14
+P1788,Product 789,Grocery,StyleHub,11285.62,5,3.6,1141,277,10721.34
+P1789,Product 790,Toys,TrueValue,8413.47,30,3.2,849,17,5889.43
+P1790,Product 791,Sports,Prime Choice,8332.01,0,3.7,366,11,8332.01
+P1791,Product 792,Grocery,TrueValue,1501.96,15,3.6,2897,179,1276.67
+P1792,Product 793,Beauty,TechTrend,5219.93,30,1.5,1089,122,3653.95
+P1793,Product 794,Books,UrbanNest,4307.5,5,4.2,4041,245,4092.12
+P1794,Product 795,Electronics,UrbanNest,5921.24,10,1.5,2038,221,5329.12
+P1795,Product 796,Toys,Prime Choice,11995.13,0,3.8,2860,372,11995.13
+P1796,Product 797,Beauty,DailyBasket,5641.17,10,2.7,4270,50,5077.05
+P1797,Product 798,Toys,TechTrend,6829.73,40,3.1,1854,487,4097.84
+P1798,Product 799,Electronics,TechTrend,6020.38,30,4.6,4683,70,4214.27
+P1799,Product 800,Clothing,ActiveGear,1490.87,0,4.6,494,479,1490.87
+P1800,Product 801,Electronics,DailyBasket,6671.42,15,4.3,3182,47,5670.71
+P1801,Product 802,Sports,SmartBuy,3013.77,30,3.0,1784,18,2109.64
+P1802,Product 803,Electronics,SmartBuy,2881.36,15,3.9,3510,261,2449.16
+P1803,Product 804,Electronics,StyleHub,1500.23,50,3.1,3786,83,750.12
+P1804,Product 805,Sports,ZenLife,5413.75,20,4.5,4130,154,4331.0
+P1805,Product 806,Books,UrbanNest,11386.24,10,2.6,998,52,10247.62
+P1806,Product 807,Grocery,SmartBuy,4218.26,0,4.9,4469,106,4218.26
+P1807,Product 808,Electronics,DailyBasket,4753.31,15,4.7,1451,356,4040.31
+P1808,Product 809,Sports,TechTrend,9675.5,5,4.0,1751,303,9191.72
+P1809,Product 810,Beauty,SmartBuy,3017.22,15,2.1,2280,134,2564.64
+P1810,Product 811,Clothing,TechTrend,13464.57,5,1.5,4800,442,12791.34
+P1811,Product 812,Clothing,SmartBuy,7850.36,30,4.4,4658,68,5495.25
+P1812,Product 813,Electronics,UrbanNest,6768.73,0,1.7,2934,10,6768.73
+P1813,Product 814,Books,TrueValue,8411.08,15,4.4,3734,142,7149.42
+P1814,Product 815,Books,SmartBuy,2573.08,40,3.0,3346,191,1543.85
+P1815,Product 816,Beauty,DailyBasket,9240.36,15,2.6,1873,386,7854.31
+P1816,Product 817,Electronics,SmartBuy,5509.56,50,4.6,4534,377,2754.78
+P1817,Product 818,Clothing,ZenLife,13467.97,40,3.4,3803,68,8080.78
+P1818,Product 819,Books,UrbanNest,2615.1,0,3.3,1979,22,2615.1
+P1819,Product 820,Electronics,DailyBasket,7654.57,50,3.2,698,180,3827.28
+P1820,Product 821,Toys,ActiveGear,9011.48,15,2.5,1312,292,7659.76
+P1821,Product 822,Books,DailyBasket,596.45,5,4.1,2962,8,566.63
+P1822,Product 823,Sports,ZenLife,5518.39,15,2.0,2938,270,4690.63
+P1823,Product 824,Toys,TrueValue,11016.0,10,4.8,4787,386,9914.4
+P1824,Product 825,Grocery,UrbanNest,12323.45,30,4.6,2300,92,8626.41
+P1825,Product 826,Books,ActiveGear,4765.43,20,2.3,3197,453,3812.34
+P1826,Product 827,Clothing,ZenLife,11998.84,5,3.9,126,16,11398.9
+P1827,Product 828,Home & Kitchen,ZenLife,14519.53,10,3.3,1191,153,13067.58
+P1828,Product 829,Toys,Prime Choice,12867.28,40,2.4,2639,404,7720.37
+P1829,Product 830,Grocery,UrbanNest,1852.01,30,5.0,4389,327,1296.41
+P1830,Product 831,Beauty,DailyBasket,11121.72,0,1.1,3916,148,11121.72
+P1831,Product 832,Beauty,TechTrend,4862.36,5,2.0,1366,376,4619.24
+P1832,Product 833,Clothing,TrueValue,14827.39,20,3.1,1019,266,11861.91
+P1833,Product 834,Books,TechTrend,7331.33,30,3.1,4079,421,5131.93
+P1834,Product 835,Electronics,DailyBasket,1923.39,40,3.4,4514,327,1154.03
+P1835,Product 836,Books,DailyBasket,10904.99,50,4.0,4539,105,5452.5
+P1836,Product 837,Clothing,UrbanNest,4912.19,50,3.5,684,471,2456.09
+P1837,Product 838,Beauty,DailyBasket,14956.46,20,3.4,3629,380,11965.17
+P1838,Product 839,Books,Prime Choice,14698.74,0,1.2,2887,34,14698.74
+P1839,Product 840,Beauty,ActiveGear,9876.05,0,2.5,1462,118,9876.05
+P1840,Product 841,Toys,DailyBasket,2033.54,40,1.9,4086,13,1220.12
+P1841,Product 842,Grocery,TechTrend,10333.92,5,2.1,2261,13,9817.22
+P1842,Product 843,Electronics,DailyBasket,1485.25,40,3.2,4180,265,891.15
+P1843,Product 844,Toys,Prime Choice,536.56,15,1.8,2841,139,456.08
+P1844,Product 845,Beauty,SmartBuy,12361.9,0,2.2,1767,293,12361.9
+P1845,Product 846,Beauty,SmartBuy,3224.53,30,1.9,4180,363,2257.17
+P1846,Product 847,Home & Kitchen,ZenLife,5746.88,15,4.8,3560,118,4884.85
+P1847,Product 848,Home & Kitchen,TrueValue,14604.49,50,4.8,2112,237,7302.24
+P1848,Product 849,Toys,StyleHub,5118.26,50,3.4,4758,33,2559.13
+P1849,Product 850,Sports,ActiveGear,4516.99,10,4.7,626,168,4065.29
+P1850,Product 851,Toys,PlayMore,13781.22,20,4.1,4159,9,11024.98
+P1851,Product 852,Home & Kitchen,ZenLife,1749.26,15,3.4,3414,121,1486.87
+P1852,Product 853,Beauty,TrueValue,11417.54,20,1.0,1375,400,9134.03
+P1853,Product 854,Clothing,SmartBuy,14822.17,40,4.1,1181,144,8893.3
+P1854,Product 855,Toys,TechTrend,13529.21,15,3.8,490,450,11499.83
+P1855,Product 856,Beauty,PlayMore,9809.5,40,3.5,3729,445,5885.7
+P1856,Product 857,Clothing,TrueValue,4778.82,10,4.0,3534,222,4300.94
+P1857,Product 858,Clothing,TrueValue,3888.65,0,3.1,3296,370,3888.65
+P1858,Product 859,Home & Kitchen,ZenLife,12306.72,50,3.8,1940,256,6153.36
+P1859,Product 860,Toys,PlayMore,13209.23,10,4.7,4408,267,11888.31
+P1860,Product 861,Books,UrbanNest,7928.51,50,2.5,1882,358,3964.26
+P1861,Product 862,Electronics,StyleHub,3739.91,0,3.8,4908,3,3739.91
+P1862,Product 863,Home & Kitchen,UrbanNest,1781.97,40,2.9,2987,425,1069.18
+P1863,Product 864,Home & Kitchen,PlayMore,1398.06,0,3.7,3159,396,1398.06
+P1864,Product 865,Books,UrbanNest,10813.97,50,4.1,4775,353,5406.98
+P1865,Product 866,Electronics,Prime Choice,6359.19,50,1.2,4530,105,3179.6
+P1866,Product 867,Beauty,SmartBuy,13589.77,20,3.6,681,84,10871.82
+P1867,Product 868,Sports,Prime Choice,11120.84,30,1.9,1073,213,7784.59
+P1868,Product 869,Toys,DailyBasket,2948.97,10,3.7,2387,120,2654.07
+P1869,Product 870,Sports,UrbanNest,9244.9,15,2.9,2394,131,7858.16
+P1870,Product 871,Beauty,DailyBasket,6588.47,50,4.1,2693,337,3294.24
+P1871,Product 872,Grocery,TechTrend,8700.6,10,1.5,1370,196,7830.54
+P1872,Product 873,Home & Kitchen,ActiveGear,11096.97,20,3.5,4744,18,8877.58
+P1873,Product 874,Electronics,TechTrend,12112.12,0,2.1,4340,129,12112.12
+P1874,Product 875,Home & Kitchen,PlayMore,12671.53,20,4.4,2156,11,10137.22
+P1875,Product 876,Clothing,TrueValue,3883.48,5,4.7,2580,80,3689.31
+P1876,Product 877,Home & Kitchen,SmartBuy,562.65,5,5.0,4391,329,534.52
+P1877,Product 878,Home & Kitchen,UrbanNest,11115.23,15,4.2,2159,353,9447.95
+P1878,Product 879,Beauty,ZenLife,1683.63,20,4.0,3248,261,1346.9
+P1879,Product 880,Beauty,ActiveGear,4791.62,40,1.9,3731,391,2874.97
+P1880,Product 881,Beauty,StyleHub,155.88,15,2.3,3829,124,132.5
+P1881,Product 882,Sports,StyleHub,10256.56,40,2.9,1627,306,6153.94
+P1882,Product 883,Clothing,StyleHub,2589.43,15,4.1,3472,266,2201.02
+P1883,Product 884,Grocery,UrbanNest,9863.36,5,4.7,27,446,9370.19
+P1884,Product 885,Grocery,StyleHub,14876.96,15,1.8,1985,440,12645.42
+P1885,Product 886,Beauty,Prime Choice,1181.87,5,4.7,4153,382,1122.78
+P1886,Product 887,Electronics,ActiveGear,1247.54,50,3.8,1521,139,623.77
+P1887,Product 888,Sports,Prime Choice,5171.0,0,3.4,296,328,5171.0
+P1888,Product 889,Books,TrueValue,13009.03,40,1.8,2181,1,7805.42
+P1889,Product 890,Electronics,ActiveGear,3310.61,20,1.2,3402,7,2648.49
+P1890,Product 891,Toys,Prime Choice,5468.99,50,3.3,2296,249,2734.5
+P1891,Product 892,Toys,ActiveGear,1119.8,50,3.6,2597,138,559.9
+P1892,Product 893,Electronics,TrueValue,11470.78,15,1.8,901,123,9750.16
+P1893,Product 894,Beauty,DailyBasket,6183.17,5,3.2,1098,308,5874.01
+P1894,Product 895,Books,UrbanNest,11412.57,10,4.4,1677,227,10271.31
+P1895,Product 896,Books,UrbanNest,13563.66,40,4.3,2881,9,8138.2
+P1896,Product 897,Sports,StyleHub,3567.4,50,4.7,4866,468,1783.7
+P1897,Product 898,Books,TechTrend,12130.01,15,2.5,1378,211,10310.51
+P1898,Product 899,Toys,StyleHub,979.56,30,2.3,1248,111,685.69
+P1899,Product 900,Clothing,PlayMore,13492.72,0,4.0,3735,7,13492.72
+P1900,Product 901,Beauty,Prime Choice,9796.1,0,2.7,4241,291,9796.1
+P1901,Product 902,Books,ActiveGear,13125.85,10,1.4,1264,476,11813.27
+P1902,Product 903,Sports,TechTrend,101.81,5,2.1,1907,361,96.72
+P1903,Product 904,Toys,TrueValue,2618.48,15,2.7,1058,459,2225.71
+P1904,Product 905,Clothing,PlayMore,5906.8,40,2.2,2749,252,3544.08
+P1905,Product 906,Home & Kitchen,TrueValue,5753.97,5,2.3,2048,13,5466.27
+P1906,Product 907,Home & Kitchen,UrbanNest,3477.51,0,2.2,4248,239,3477.51
+P1907,Product 908,Clothing,UrbanNest,5785.4,5,1.2,2476,437,5496.13
+P1908,Product 909,Toys,StyleHub,2018.97,0,3.5,4016,241,2018.97
+P1909,Product 910,Sports,Prime Choice,6249.55,5,3.4,4603,468,5937.07
+P1910,Product 911,Clothing,TechTrend,12054.88,10,3.6,3197,341,10849.39
+P1911,Product 912,Beauty,SmartBuy,7237.62,20,1.8,4586,148,5790.1
+P1912,Product 913,Beauty,PlayMore,367.22,10,2.2,3553,235,330.5
+P1913,Product 914,Home & Kitchen,PlayMore,6378.94,10,3.5,4440,305,5741.05
+P1914,Product 915,Books,StyleHub,503.93,20,3.4,1761,477,403.14
+P1915,Product 916,Sports,UrbanNest,14496.99,20,3.0,220,166,11597.59
+P1916,Product 917,Home & Kitchen,StyleHub,1998.19,50,2.4,4818,19,999.1
+P1917,Product 918,Books,ActiveGear,10644.26,50,4.7,4623,215,5322.13
+P1918,Product 919,Books,TechTrend,14594.34,15,2.4,2888,342,12405.19
+P1919,Product 920,Grocery,Prime Choice,12407.81,40,2.8,1664,134,7444.69
+P1920,Product 921,Beauty,DailyBasket,10519.5,40,3.7,3986,392,6311.7
+P1921,Product 922,Toys,ZenLife,12607.81,15,3.2,4576,128,10716.64
+P1922,Product 923,Electronics,ZenLife,14728.78,10,2.4,2977,409,13255.9
+P1923,Product 924,Toys,StyleHub,9357.65,10,2.7,1871,421,8421.88
+P1924,Product 925,Electronics,ActiveGear,8431.41,0,4.2,1462,293,8431.41
+P1925,Product 926,Clothing,TechTrend,9460.38,0,2.1,344,245,9460.38
+P1926,Product 927,Beauty,SmartBuy,8036.4,40,1.6,44,188,4821.84
+P1927,Product 928,Books,ZenLife,9562.46,15,2.3,2068,43,8128.09
+P1928,Product 929,Sports,TechTrend,6802.1,30,4.4,1514,85,4761.47
+P1929,Product 930,Electronics,Prime Choice,3354.02,50,1.4,2598,43,1677.01
+P1930,Product 931,Toys,TrueValue,1890.8,30,5.0,1001,329,1323.56
+P1931,Product 932,Books,ActiveGear,1117.35,15,3.2,1033,374,949.75
+P1932,Product 933,Electronics,UrbanNest,4022.67,0,4.9,2040,445,4022.67
+P1933,Product 934,Electronics,TechTrend,786.29,40,4.8,273,377,471.77
+P1934,Product 935,Grocery,Prime Choice,8550.41,40,2.8,2647,389,5130.25
+P1935,Product 936,Electronics,SmartBuy,4328.33,0,1.8,1779,144,4328.33
+P1936,Product 937,Sports,DailyBasket,12385.39,30,1.7,4476,50,8669.77
+P1937,Product 938,Beauty,UrbanNest,1205.26,5,2.0,478,241,1145.0
+P1938,Product 939,Sports,DailyBasket,3471.86,5,3.8,515,293,3298.27
+P1939,Product 940,Home & Kitchen,SmartBuy,10980.4,0,2.1,4286,407,10980.4
+P1940,Product 941,Books,Prime Choice,9021.84,5,2.4,1191,50,8570.75
+P1941,Product 942,Beauty,ZenLife,1059.98,20,2.8,2668,265,847.98
+P1942,Product 943,Grocery,DailyBasket,13170.75,15,4.7,1411,119,11195.14
+P1943,Product 944,Beauty,UrbanNest,13171.08,15,1.8,3280,199,11195.42
+P1944,Product 945,Beauty,StyleHub,5022.41,0,1.0,271,404,5022.41
+P1945,Product 946,Toys,PlayMore,5171.39,10,1.2,142,247,4654.25
+P1946,Product 947,Beauty,TechTrend,14836.51,50,4.6,3332,69,7418.26
+P1947,Product 948,Grocery,ZenLife,9429.65,30,3.6,787,340,6600.75
+P1948,Product 949,Sports,DailyBasket,8016.15,0,2.1,1681,56,8016.15
+P1949,Product 950,Beauty,TrueValue,12588.31,5,1.7,622,381,11958.89
+P1950,Product 951,Clothing,TechTrend,4350.11,30,2.2,3841,38,3045.08
+P1951,Product 952,Books,StyleHub,6494.25,10,1.5,3676,471,5844.82
+P1952,Product 953,Beauty,SmartBuy,4089.14,5,4.8,2572,288,3884.68
+P1953,Product 954,Books,PlayMore,11858.29,40,4.1,3260,442,7114.97
+P1954,Product 955,Clothing,Prime Choice,8642.48,50,2.8,4712,17,4321.24
+P1955,Product 956,Clothing,StyleHub,9916.15,20,4.5,66,439,7932.92
+P1956,Product 957,Books,StyleHub,3858.63,5,2.0,4286,219,3665.7
+P1957,Product 958,Electronics,SmartBuy,3380.58,20,3.9,4616,312,2704.46
+P1958,Product 959,Home & Kitchen,ActiveGear,7376.27,30,4.4,1140,243,5163.39
+P1959,Product 960,Toys,SmartBuy,11089.47,20,2.4,2314,351,8871.58
+P1960,Product 961,Electronics,ActiveGear,7925.6,30,4.0,2532,459,5547.92
+P1961,Product 962,Electronics,ActiveGear,585.45,30,2.2,3580,303,409.82
+P1962,Product 963,Sports,ZenLife,13041.29,30,2.2,1187,297,9128.9
+P1963,Product 964,Toys,ZenLife,1062.9,30,1.4,4471,282,744.03
+P1964,Product 965,Toys,UrbanNest,14341.74,30,2.8,4748,73,10039.22
+P1965,Product 966,Electronics,DailyBasket,473.64,5,3.9,3339,109,449.96
+P1966,Product 967,Beauty,DailyBasket,10447.01,30,4.8,548,179,7312.91
+P1967,Product 968,Sports,Prime Choice,1323.97,5,3.4,4087,425,1257.77
+P1968,Product 969,Sports,DailyBasket,13668.99,30,4.5,72,31,9568.29
+P1969,Product 970,Clothing,ZenLife,7019.52,20,4.3,198,233,5615.62
+P1970,Product 971,Grocery,UrbanNest,2148.24,40,1.7,3201,281,1288.94
+P1971,Product 972,Toys,UrbanNest,5177.49,30,2.9,1781,24,3624.24
+P1972,Product 973,Electronics,ActiveGear,2555.05,10,1.5,571,330,2299.54
+P1973,Product 974,Clothing,SmartBuy,2640.84,30,3.7,790,278,1848.59
+P1974,Product 975,Books,Prime Choice,14226.76,30,4.8,1638,225,9958.73
+P1975,Product 976,Home & Kitchen,ActiveGear,6733.61,20,1.5,1831,56,5386.89
+P1976,Product 977,Grocery,SmartBuy,11852.94,50,3.9,1855,179,5926.47
+P1977,Product 978,Grocery,DailyBasket,9629.76,15,3.5,1174,231,8185.3
+P1978,Product 979,Grocery,ActiveGear,10178.43,20,3.3,3740,381,8142.74
+P1979,Product 980,Sports,TechTrend,2061.36,10,2.6,3277,342,1855.22
+P1980,Product 981,Books,DailyBasket,3588.58,15,2.4,178,476,3050.29
+P1981,Product 982,Grocery,SmartBuy,11822.37,0,1.2,2244,286,11822.37
+P1982,Product 983,Books,Prime Choice,14564.39,0,1.9,4086,63,14564.39
+P1983,Product 984,Beauty,SmartBuy,4013.13,50,1.1,734,454,2006.56
+P1984,Product 985,Grocery,ActiveGear,4145.65,10,3.3,798,231,3731.08
+P1985,Product 986,Home & Kitchen,ActiveGear,7145.64,20,1.4,787,288,5716.51
+P1986,Product 987,Books,StyleHub,14759.2,5,4.5,2795,212,14021.24
+P1987,Product 988,Books,Prime Choice,4106.76,10,3.1,4304,257,3696.08
+P1988,Product 989,Home & Kitchen,TrueValue,6163.29,40,3.8,4588,17,3697.97
+P1989,Product 990,Grocery,DailyBasket,13382.94,15,2.6,3084,174,11375.5
+P1990,Product 991,Home & Kitchen,UrbanNest,142.53,15,3.2,2918,416,121.15
+P1991,Product 992,Books,Prime Choice,691.55,30,4.8,731,228,484.08
+P1992,Product 993,Home & Kitchen,UrbanNest,9100.27,0,1.3,1129,225,9100.27
+P1993,Product 994,Books,Prime Choice,13619.87,50,2.0,3446,83,6809.94
+P1994,Product 995,Books,Prime Choice,3658.2,15,4.1,1605,290,3109.47
+P1995,Product 996,Beauty,SmartBuy,7097.13,10,1.4,3778,434,6387.42
+P1996,Product 997,Electronics,Prime Choice,6811.38,15,1.3,2745,369,5789.67
+P1997,Product 998,Books,StyleHub,7146.75,50,2.4,3170,245,3573.38
+P1998,Product 999,Grocery,TrueValue,9375.17,50,1.4,4689,401,4687.58
+P1999,Product 1000,Clothing,ActiveGear,7098.65,50,3.3,2933,109,3549.32
